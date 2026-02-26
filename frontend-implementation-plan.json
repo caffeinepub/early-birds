@@ -1,0 +1,136 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Redesign Early Birds for Kids Age 3–14 with Trending Clothes, Shoes & Accessories",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "summary": "Update all site copy, taglines, and marketing language to target children aged 3–14 years and their parents instead of teenagers",
+      "acceptanceCriteria": [
+        "Hero section tagline and body text reference kids aged 3–14 years",
+        "WhyChooseUs section highlights children-specific benefits (e.g., safe fabrics, age-appropriate sizing, fun designs)",
+        "Footer and all other sections use child/parent-focused language, not teen-focused language"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Update hero tagline, heading, and CTA copy to reference kids aged 3–14. Replace teen-focused language with child/parent messaging. Update stats to reflect a kids' clothing brand context (e.g., '5000+ Happy Kids', 'Age 3–14')."
+        },
+        {
+          "path": "frontend/src/components/WhyChooseUs.tsx",
+          "operation": "modify",
+          "description": "Revise all six feature cards to highlight children-specific benefits such as safe fabrics, age-appropriate sizing, fun designs, parent-friendly returns, and kid-tested durability. Replace testimonials with parent reviews focusing on quality for young children and tweens."
+        },
+        {
+          "path": "frontend/src/components/Footer.tsx",
+          "operation": "modify",
+          "description": "Update footer brand description and newsletter copy to target parents of children aged 3–14. Revise any remaining teen-focused language to child/parent-focused phrasing."
+        },
+        {
+          "path": "frontend/src/components/Navbar.tsx",
+          "operation": "modify",
+          "description": "Update the navbar tagline or any visible text to reflect a kids' clothing brand if present. Ensure CTA button text remains family-friendly."
+        }
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "summary": "Expand product catalog to at least 12 items across Clothes, Shoes, and Accessories categories with updated category structure",
+      "acceptanceCriteria": [
+        "At least 12 sample products exist in sampleProducts.ts",
+        "Products are spread across Clothes, Shoes, and Accessories categories",
+        "Each product has a name, price, image, and one of the new category badges",
+        "The category filter bar in ProductGrid reflects the updated categories",
+        "Category color badges are visually distinct for each new category"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/types/product.ts",
+          "operation": "modify",
+          "description": "Update ProductCategory enum to include Clothes, Shoes, and Accessories as primary categories. Update categoryColors map to assign distinct brand color classes to each new category (e.g., Clothes: brand-pink, Shoes: brand-orange, Accessories: brand-purple)."
+        },
+        {
+          "path": "frontend/src/data/sampleProducts.ts",
+          "operation": "modify",
+          "description": "Expand sampleProducts array to include at least 12 products covering Clothes, Shoes, and Accessories. Use generated image filenames from frontend/public/assets/generated (kids-clothes-product-1.dim_400x400.png, kids-shoes-product-1.dim_400x400.png, kids-accessories-product-1.dim_400x400.png, kids-clothes-product-2.dim_400x400.png, kids-clothes-product-3.dim_400x400.png, kids-shoes-product-2.dim_400x400.png, kids-accessories-product-2.dim_400x400.png, kids-clothes-product-4.dim_400x400.png). Ensure each product has a child-appropriate name, realistic price, and the correct category badge."
+        },
+        {
+          "path": "frontend/src/components/ProductGrid.tsx",
+          "operation": "modify",
+          "description": "Update category filter bar to display Clothes, Shoes, and Accessories categories. Ensure category badges render with updated color mappings from categoryColors. Verify product grouping logic supports the new category structure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "summary": "Refresh visual theme to be more playful and age-appropriate for children aged 3–14 using updated colors, typography, and decorative elements",
+      "acceptanceCriteria": [
+        "Color palette and decorative elements feel appropriate for children aged 3–14",
+        "Typography remains bold and fun but is legible for a parent audience",
+        "Hero, navbar, product grid, and footer all reflect the refreshed child-friendly theme",
+        "No design elements feel exclusively 'teen' branded"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Adjust CSS custom property values for brand color palette to feel more playful and child-friendly while retaining vibrant multi-color energy. Update typography utilities and any decorative element styles (e.g., emoji animations, floating elements) to feel more whimsical and age-appropriate for kids 3–14."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update Tailwind theme extension with child-friendly color palette adjustments in oklch space. Ensure font scales remain legible for parents. Optionally update keyframe animations (float, spin-slow) to feel more playful if needed."
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Add or update floating emoji decorations to include child-friendly emojis (🎈, 🌈, ⭐, 🎨). Ensure gradient overlays and button styles reflect the refreshed playful theme."
+        },
+        {
+          "path": "frontend/src/components/ProductCard.tsx",
+          "operation": "modify",
+          "description": "Update card styling to feel more playful and child-friendly. Adjust hover effects, badge colors, and button styles to align with the refreshed theme. Ensure category badges use the updated color mappings."
+        },
+        {
+          "path": "frontend/src/components/FeaturedCollections.tsx",
+          "operation": "modify",
+          "description": "Update card colors and decorative elements to feel more whimsical and child-appropriate. Ensure promotional banner style matches the refreshed theme."
+        }
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "summary": "Update FeaturedCollections to showcase four child-relevant categories: Trending Outfits, Cool Shoes, Fun Accessories, and Seasonal Picks",
+      "acceptanceCriteria": [
+        "FeaturedCollections displays exactly four updated collection cards",
+        "Cards are labeled Trending Outfits, Cool Shoes, Fun Accessories, and Seasonal Picks",
+        "Each card has a distinct color and a short child-appropriate description",
+        "Smooth-scroll navigation links in the cards remain functional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/FeaturedCollections.tsx",
+          "operation": "modify",
+          "description": "Replace the four existing category cards with new collection cards labeled 'Trending Outfits', 'Cool Shoes', 'Fun Accessories', and 'Seasonal Picks'. Assign distinct brand colors to each card. Write short child-appropriate descriptions for each collection. Ensure smooth-scroll navigation links remain functional and target the products section."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Wire generated product placeholder images into the product catalog as static assets",
+      "acceptanceCriteria": [
+        "Generated product images are placed in frontend/public/assets/generated",
+        "sampleProducts.ts references correct filenames for each product",
+        "All product images render without broken links in the ProductGrid"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/data/sampleProducts.ts",
+          "operation": "modify",
+          "description": "Update image paths in sampleProducts array to reference generated image filenames using the workspace path pattern: /assets/generated/kids-clothes-product-1.dim_400x400.png, /assets/generated/kids-shoes-product-1.dim_400x400.png, /assets/generated/kids-accessories-product-1.dim_400x400.png, /assets/generated/kids-clothes-product-2.dim_400x400.png, /assets/generated/kids-clothes-product-3.dim_400x400.png, /assets/generated/kids-shoes-product-2.dim_400x400.png, /assets/generated/kids-accessories-product-2.dim_400x400.png, /assets/generated/kids-clothes-product-4.dim_400x400.png. Ensure all products have valid image references."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Minimal Motoko actor file with an empty actor definition, serving as the backend entry point.",
+  "feature_evidence.json": "Feature evidence report mapping implemented features (audience update, product catalog expansion, visual theme refresh) to their relevant source files, components, and test IDs with confidence ratings.",
+  "frontend-file-summaries.txt": "JSON document providing one-sentence summaries of each frontend source file, describing the purpose and key changes made to each component, style, and data file.",
+  "frontend/index.css": "Base Tailwind CSS file defining OKLCH CSS custom properties for the light and dark theme color tokens used throughout the app.",
+  "frontend/index.html": "HTML entry point for the React app titled 'Early Birds', mounting the app into a root div and loading the main TypeScript module.",
+  "frontend/src/App.tsx": "Root React component that composes the full single-page layout by rendering Navbar, HeroSection, FeaturedCollections, ProductGrid, WhyChooseUs, and Footer in order.",
+  "frontend/src/components/FeaturedCollections.tsx": "Section component displaying four color-blocked kids' collection cards (Trending Outfits, Cool Shoes, Fun Accessories, Seasonal Picks) and a promotional discount banner targeting parents.",
+  "frontend/src/components/Footer.tsx": "Full-page footer with a newsletter signup, brand description targeting kids aged 3–14, quick navigation links, social media icons, and contact information.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section with a background image, gradient overlay, floating emoji decorations, and child-focused copy with CTA buttons for the Early Birds kids' clothing brand.",
+  "frontend/src/components/Navbar.tsx": "Responsive fixed navbar for the Early Birds kids fashion site with smooth-scroll navigation links, a mobile hamburger menu, and a scroll-aware background blur effect.",
+  "frontend/src/components/ProductCard.tsx": "Displays a single product with its image, category badge, name, price, a wishlist toggle, and an add-to-cart button with brief confirmation feedback.",
+  "frontend/src/components/ProductGrid.tsx": "Renders the collections section with category filter buttons and a responsive grid of ProductCard components filtered from sampleProducts.",
+  "frontend/src/components/WhyChooseUs.tsx": "Marketing section showcasing six brand feature cards and three parent testimonials on a dark background with colorful styling.",
+  "frontend/src/data/sampleProducts.ts": "Exports a static array of 12 sample Product objects covering Clothes, Shoes, and Accessories categories with names, prices, image URLs, and new/bestseller flags.",
+  "frontend/src/hooks/useActor.ts": "Custom hook that creates and caches an ICP backend actor (anonymous or authenticated) using React Query, invalidating dependent queries whenever the identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider context and useInternetIdentity hook that manage DFINITY AuthClient lifecycle, login/logout, and identity persistence across page reloads.",
+  "frontend/src/index.css": "Global CSS file that imports Google Fonts (Fredoka One, Nunito), sets up Tailwind directives, defines CSS custom properties for a playful kids brand color palette (coral, lime, yellow, hotpink, teal, orange, purple) in both light and dark modes, and adds utility classes for brand colors and typography.",
+  "frontend/src/main.tsx": "React app entry point that wraps the App component with QueryClientProvider (React Query) and InternetIdentityProvider before mounting to the DOM.",
+  "frontend/src/types/product.ts": "Defines the Product interface, ProductCategory enum (Clothes, Shoes, Accessories), and a categoryColors mapping that associates each category with Tailwind color classes for badges.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the theme with custom fonts (Fredoka One, Nunito), a vibrant kids brand color palette using oklch values, custom border radii, brand box shadows, and animation keyframes; includes typography, container-queries, and animate plugins.",
+  "project_state.json": "Project state metadata describing the 'Early Birds' kids clothing brand website (ages 3-14), listing existing features, required product images, architectural notes, and versioning information for the build planner."
+}

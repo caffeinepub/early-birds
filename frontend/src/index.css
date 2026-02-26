@@ -1,0 +1,255 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.75rem;
+
+    /* Core palette - playful kids brand */
+    --background: 0.98 0.008 85;
+    --foreground: 0.15 0.02 260;
+
+    --card: 1 0 0;
+    --card-foreground: 0.15 0.02 260;
+
+    --popover: 1 0 0;
+    --popover-foreground: 0.15 0.02 260;
+
+    --primary: 0.65 0.22 25;
+    --primary-foreground: 1 0 0;
+
+    --secondary: 0.85 0.2 140;
+    --secondary-foreground: 0.15 0.02 260;
+
+    --muted: 0.94 0.01 90;
+    --muted-foreground: 0.45 0.02 260;
+
+    --accent: 0.88 0.2 95;
+    --accent-foreground: 0.15 0.02 260;
+
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    --border: 0.88 0.02 90;
+    --input: 0.88 0.02 90;
+    --ring: 0.65 0.22 25;
+
+    /* Brand colors - bright & playful for kids */
+    --coral: 0.65 0.22 25;
+    --lime: 0.84 0.24 140;
+    --yellow: 0.90 0.2 95;
+    --hotpink: 0.68 0.28 355;
+    --teal: 0.72 0.18 195;
+    --orange: 0.74 0.2 55;
+    --purple: 0.65 0.22 290;
+
+    --chart-1: 0.646 0.222 41.116;
+    --chart-2: 0.6 0.118 184.704;
+    --chart-3: 0.398 0.07 227.392;
+    --chart-4: 0.828 0.189 84.429;
+    --chart-5: 0.769 0.188 70.08;
+
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0 0;
+    --sidebar-primary: 0.205 0 0;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.97 0 0;
+    --sidebar-accent-foreground: 0.205 0 0;
+    --sidebar-border: 0.922 0 0;
+    --sidebar-ring: 0.708 0 0;
+  }
+
+  .dark {
+    --background: 0.12 0.02 260;
+    --foreground: 0.97 0.005 90;
+    --card: 0.18 0.02 260;
+    --card-foreground: 0.97 0.005 90;
+    --popover: 0.18 0.02 260;
+    --popover-foreground: 0.97 0.005 90;
+    --primary: 0.65 0.22 25;
+    --primary-foreground: 1 0 0;
+    --secondary: 0.25 0.03 260;
+    --secondary-foreground: 0.97 0.005 90;
+    --muted: 0.22 0.02 260;
+    --muted-foreground: 0.65 0.02 260;
+    --accent: 0.88 0.2 95;
+    --accent-foreground: 0.15 0.02 260;
+    --destructive: 0.704 0.191 22.216;
+    --destructive-foreground: 0.205 0 0;
+    --border: 1 0 0 / 10%;
+    --input: 1 0 0 / 15%;
+    --ring: 0.65 0.22 25;
+    --sidebar: 0.205 0 0;
+    --sidebar-foreground: 0.985 0 0;
+    --sidebar-primary: 0.488 0.243 264.376;
+    --sidebar-primary-foreground: 0.985 0 0;
+    --sidebar-accent: 0.269 0 0;
+    --sidebar-accent-foreground: 0.985 0 0;
+    --sidebar-border: 1 0 0 / 10%;
+    --sidebar-ring: 0.439 0 0;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: 'Nunito', sans-serif;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Fredoka One', cursive;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Fredoka One', cursive;
+  }
+
+  .font-body {
+    font-family: 'Nunito', sans-serif;
+  }
+
+  .section-coral {
+    background-color: oklch(var(--coral));
+  }
+
+  .section-lime {
+    background-color: oklch(var(--lime));
+  }
+
+  .section-yellow {
+    background-color: oklch(var(--yellow));
+  }
+
+  .section-hotpink {
+    background-color: oklch(var(--hotpink));
+  }
+
+  .section-teal {
+    background-color: oklch(var(--teal));
+  }
+
+  .section-orange {
+    background-color: oklch(var(--orange));
+  }
+
+  .text-coral {
+    color: oklch(var(--coral));
+  }
+
+  .text-lime {
+    color: oklch(var(--lime));
+  }
+
+  .text-yellow {
+    color: oklch(var(--yellow));
+  }
+
+  .text-hotpink {
+    color: oklch(var(--hotpink));
+  }
+
+  .text-teal {
+    color: oklch(var(--teal));
+  }
+
+  .text-orange {
+    color: oklch(var(--orange));
+  }
+
+  .bg-coral {
+    background-color: oklch(var(--coral));
+  }
+
+  .bg-lime {
+    background-color: oklch(var(--lime));
+  }
+
+  .bg-yellow-brand {
+    background-color: oklch(var(--yellow));
+  }
+
+  .bg-hotpink {
+    background-color: oklch(var(--hotpink));
+  }
+
+  .bg-teal {
+    background-color: oklch(var(--teal));
+  }
+
+  .bg-orange-brand {
+    background-color: oklch(var(--orange));
+  }
+
+  .gradient-hero {
+    background: linear-gradient(135deg,
+      oklch(0.68 0.24 25) 0%,
+      oklch(0.74 0.22 55) 20%,
+      oklch(0.90 0.2 95) 40%,
+      oklch(0.68 0.28 355) 65%,
+      oklch(0.65 0.22 290) 80%,
+      oklch(0.72 0.18 195) 100%
+    );
+  }
+
+  .gradient-rainbow {
+    background: linear-gradient(90deg,
+      oklch(0.65 0.22 25),
+      oklch(0.74 0.2 55),
+      oklch(0.90 0.2 95),
+      oklch(0.84 0.24 140),
+      oklch(0.72 0.18 195),
+      oklch(0.65 0.22 290),
+      oklch(0.68 0.28 355)
+    );
+  }
+
+  .card-hover {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+  }
+
+  .card-hover:hover {
+    transform: translateY(-6px) rotate(0.5deg);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  }
+
+  .wiggle {
+    animation: wiggle 0.5s ease-in-out;
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-4deg); }
+    75% { transform: rotate(4deg); }
+  }
+
+  .bounce-slow {
+    animation: bounce-slow 3s ease-in-out infinite;
+  }
+
+  @keyframes bounce-slow {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  .stripe-pattern {
+    background-image: repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 10px,
+      rgba(255,255,255,0.08) 10px,
+      rgba(255,255,255,0.08) 20px
+    );
+  }
+
+  .dots-pattern {
+    background-image: radial-gradient(circle, rgba(255,255,255,0.15) 1px, transparent 1px);
+    background-size: 20px 20px;
+  }
+}

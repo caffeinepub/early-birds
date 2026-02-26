@@ -1,0 +1,127 @@
+{
+  "kind": "build_request",
+  "title": "Redesign Early Birds for Kids Age 3–14 with Trending Clothes, Shoes & Accessories",
+  "projectName": "Early Birds Kids",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-6",
+      "text": "Update the site's target audience from teenagers to children aged 3–14 years. Revise all copy, taglines, section headings, and marketing language across the homepage hero, 'Why Choose Us', and footer to reflect a children's clothing brand aimed at kids and their parents.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Create a business website for kids between age limit 3 - 14 years"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section tagline and body text reference kids aged 3–14 years",
+        "WhyChooseUs section highlights children-specific benefits (e.g., safe fabrics, age-appropriate sizing, fun designs)",
+        "Footer and all other sections use child/parent-focused language, not teen-focused language"
+      ]
+    },
+    {
+      "id": "REQ-7",
+      "text": "Expand the product catalog to include at least 12 sample items covering Clothes, Shoes, and Accessories categories with trending children's styles. Each product must have a name, price, category badge, and a placeholder image. Update the ProductCategory enum and categoryColors map to include Clothes, Shoes, and Accessories as primary categories alongside or replacing the existing Tops/Bottoms/Outerwear/Accessories groupings.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "aesthetic clothes, shoes and accessories that are trending"
+        ]
+      },
+      "acceptanceCriteria": [
+        "At least 12 sample products exist in sampleProducts.ts",
+        "Products are spread across Clothes, Shoes, and Accessories categories",
+        "Each product has a name, price, image, and one of the new category badges",
+        "The category filter bar in ProductGrid reflects the updated categories",
+        "Category color badges are visually distinct for each new category"
+      ]
+    },
+    {
+      "id": "REQ-8",
+      "text": "Refresh the visual theme to feel more playful and age-appropriate for young children (3–14 years). Update color palette, typography scale, and decorative elements (icons, emojis, illustrations) across all components to feel more whimsical and child-friendly while retaining the vibrant multi-color energy. Ensure the design appeals to both young children and the parents purchasing for them.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "kids between age limit 3 - 14 years",
+          "aesthetic clothes, shoes and accessories that are trending"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Color palette and decorative elements feel appropriate for children aged 3–14",
+        "Typography remains bold and fun but is legible for a parent audience",
+        "Hero, navbar, product grid, and footer all reflect the refreshed child-friendly theme",
+        "No design elements feel exclusively 'teen' branded"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Update the FeaturedCollections section to showcase four child-relevant collection categories: Trending Outfits, Cool Shoes, Fun Accessories, and Seasonal Picks. Update the card labels, descriptions, and color coding to match the new kids-focused category structure.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "aesthetic clothes, shoes and accessories that are trending"
+        ]
+      },
+      "acceptanceCriteria": [
+        "FeaturedCollections displays exactly four updated collection cards",
+        "Cards are labeled Trending Outfits, Cool Shoes, Fun Accessories, and Seasonal Picks",
+        "Each card has a distinct color and a short child-appropriate description",
+        "Smooth-scroll navigation links in the cards remain functional"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Render newly generated product placeholder images for Clothes, Shoes, and Accessories as static assets at frontend/public/assets/generated. Update sampleProducts.ts to reference these generated image filenames.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "aesthetic clothes, shoes and accessories that are trending"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Generated product images are placed in frontend/public/assets/generated",
+        "sampleProducts.ts references correct filenames for each product",
+        "All product images render without broken links in the ProductGrid"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ or frontend/src/components/ui/ (immutable paths)",
+    "Do not add a backend data layer; all product data remains as static TypeScript arrays",
+    "Retain the existing multi-color vibrant brand identity while adapting it for a younger audience"
+  ],
+  "nonGoals": [
+    "E-commerce checkout or payment processing",
+    "User authentication or login",
+    "Real-time inventory or backend product management",
+    "Age verification gating"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Bright kids' clothing item flat-lay with colorful t-shirts, dresses and pants for children (kids-clothes-product-1.dim_400x400.png)",
+      "Pair of fun colorful children's sneakers on a white background (kids-shoes-product-1.dim_400x400.png)",
+      "Colorful kids' accessories collection: backpack, hat, and sunglasses on a pastel background (kids-accessories-product-1.dim_400x400.png)",
+      "Cute children's hoodie in bright coral color on a white background (kids-clothes-product-2.dim_400x400.png)",
+      "Trendy kids' denim shorts with colorful patches on a white background (kids-clothes-product-3.dim_400x400.png)",
+      "Bright yellow children's rain boots with playful polka dots (kids-shoes-product-2.dim_400x400.png)",
+      "Kids' sparkly hair accessories set with clips and scrunchies on a pastel background (kids-accessories-product-2.dim_400x400.png)",
+      "Colorful children's windbreaker jacket in lime green and orange (kids-clothes-product-4.dim_400x400.png)"
+    ],
+    "edits": []
+  }
+}
